@@ -1,5 +1,3 @@
-This page will contain what I did for task B1.
-
 # Setup environment and requirements file
 
 In order to launch a virtual environment, I need to download a tool (virtualenv or conda). In this assignment, I choose virtualenv.
@@ -63,17 +61,53 @@ Now we can successfully run train.py and test.py:
 
 # Understanding of v0.1 code
 
-At the very top, we import the libraries needed.
+The v0.1 code implements stock price prediction using recurrent neutral neutral (RNN) and LSTM (Long Short-term memory) layers. The code provides the following steps:
+
+## Importing libraries
+
+The necessary libraries such as NumPy, Matplotlib, pandas, TensorFlow, and yfinance are imported.
 
 <img width="565" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/b4dc8024-6ce7-4563-9cd0-c23f9f5c8eb2">
 
-## Load data
+## Loading data
 
 <img width="631" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/59829c05-1280-4107-9d46-ec9ca06b6cda">
 
 At this stage, the program load the data of Tesla from "yahoo" data source and use the data from '2015-01-01' to '2020-01-01' to train the model. The data will be loaded to "data" variable
 
-## Prepare data
+## Preparing data
 
-The data is then be processed.
+<img width="689" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/34ed0bbb-6347-4e2e-ac28-a5fc2fcceaa6">
+
+The closing prices are chosen from the downloaded data, which are scaled and normalized using a MinMaxScaler. The data is then reshaped into sequences for input into the LSTM model. 60 days is the number of days that is chosen for training prediction.
+
+## Building model
+
+<img width="758" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/bae7e74d-9e83-4c24-a3cd-ce79ed792628">
+
+TensorFlow Keras API is used to build a sequential neural network model. It consists of three LSTM layers with dropout regularization and a dense output layer.
+
+## Training the model
+
+<img width="656" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/33287390-32fe-4c8b-be5a-35f64ed06d12">
+
+The model is trained using the training data, which consists of sequences of historical stock prices. The loss function used for optimization is "mean squared error", and the model is trained for 25 epochs.
+
+## Testing the model
+
+<img width="738" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/50612ec3-93ad-404e-a7a4-489a3e762221">
+
+Historical stock price data from '2020-01-02' to '2022-12-31' is loaded for testing the trained model's performance. The model inputs are prepared, and predictions are made using the trained model. The predictions are then scaled back to the original range.
+
+## Plotting results
+
+<img width="706" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/67b9e48e-45fe-4e99-916e-650a0614f8de">
+
+The actual and predicted stock prices are plotted using Matplotlib for visual comparison.
+
+##Predicting the next day
+
+<img width="693" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/388de1e8-6bb4-4550-aafe-eeb2a35a7717">
+
+The model is used to predict the stock price for the next day based on the most recent historical data.
 
