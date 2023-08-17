@@ -111,3 +111,23 @@ The actual and predicted stock prices are plotted using Matplotlib for visual co
 
 The model is used to predict the stock price for the next day based on the most recent historical data.
 
+# Attempts to run P2
+
+<img width="1212" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/8d5b92bb-f1d6-4268-a60a-b736e3369f4f">
+
+<img width="555" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/cf51e7a1-7bf9-4a64-9d61-7929ca08e9b7">
+
+<img width="587" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/d7d5ccd5-576d-434a-904d-3ff15ae6d7d7">
+
+<img width="1219" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/afa40102-ce57-46ef-989d-cf3671154901">
+
+<img width="1217" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/f956c27f-97aa-4117-bc70-0f109b5e88a0">
+
+<img width="625" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/6d860a6b-564e-4123-a300-c5f7ed1491ee">
+
+<img width="1218" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/1fad6556-e595-4c3d-9423-8af679e380bd">
+
+`from keras.layers import BatchNormalization`
+
+
+
