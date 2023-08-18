@@ -1,1 +1,1 @@
-Welcome to the fintech101 wiki!
+Get the links to weekly report through the sidebar.
