@@ -86,7 +86,7 @@ Finally, we use show function to draw the charts.
 
 Final visulization:
 
-![image](https://github.com/nglinhbao/fintech101/assets/110576552/40cff8f4-8b80-45b4-be29-01bd9e2db818)
+![image](https://github.com/nglinhbao/fintech101/assets/110576552/6d5593ec-4287-40bc-8d7a-fbf068688eff)
 
 For a clearer visulization, I limit the date range from 2015-01-01 to 2015-03-01.
 
@@ -94,4 +94,9 @@ For a clearer visulization, I limit the date range from 2015-01-01 to 2015-03-01
 
 ![image](https://github.com/nglinhbao/fintech101/assets/110576552/4a385402-d233-40a9-8815-6971905fb42e)
 
+Hovering function:
+
+![image](https://github.com/nglinhbao/fintech101/assets/110576552/a2f1d5ee-5082-4010-ab85-b926c4681012)
+
+![image](https://github.com/nglinhbao/fintech101/assets/110576552/0a40d8f6-63f7-46e8-bd45-2abb93f4a58a)
 
