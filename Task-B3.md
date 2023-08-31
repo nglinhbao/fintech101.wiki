@@ -16,15 +16,9 @@ Printing out df:
 
 <img width="633" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/cc4e4e02-fed5-427d-a85f-a948e46c727d">
 
-However, the result this function still includes the redundant rows that are between the gaps of n trading days. Therefore, I created `delete_gaps` function to solve this.
+However, the result this function still includes the redundant rows that are between the gaps of n trading days. 
 
-<img width="360" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/16211a09-0359-4974-881a-529db0d44e4b">
-
-Printing out df:
-
-<img width="636" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/cef6341e-027a-4bb1-bc2c-b6642f5efe99">
-
-I tried implementing `step` parameter into `rolling`. However, it includes the first date and rolls from that date, which is not what we wish for.
+At first, I tried implementing `step` parameter into `rolling`. However, it includes the first date and rolls from that date, which is not what we wish for.
 
 <img width="630" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/3106577f-dce8-41d9-b530-c859992191df">
 
@@ -32,6 +26,13 @@ Printing out df:
 
 <img width="633" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/39dd2307-e1ad-4d51-8d7a-65df93798012">
 
+Therefore, I created `delete_gaps` function to solve this.
+
+<img width="360" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/16211a09-0359-4974-881a-529db0d44e4b">
+
+Printing out df:
+
+<img width="636" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/cef6341e-027a-4bb1-bc2c-b6642f5efe99">
 
 We also need to create the Median column to display the boxplot chart. This function will calculate the mean of High, Low, Open and Close columns.
 
