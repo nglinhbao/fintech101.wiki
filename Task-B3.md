@@ -34,6 +34,8 @@ Printing out df:
 
 <img width="636" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/cef6341e-027a-4bb1-bc2c-b6642f5efe99">
 
+If the users don't want to have this option, they can set the parameter of trading_days to 1, so the code will implement each row of the dataframe.
+
 We also need to create the Median column to display the boxplot chart. This function will calculate the mean of High, Low, Open and Close columns.
 
 <img width="537" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/2773ea0e-cd16-45de-adfc-0a81e1ad9e41">
