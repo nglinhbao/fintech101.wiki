@@ -1,5 +1,7 @@
 # Data processing 2
 
+For clarification, the main code has been moved to main folder.
+
 For this assignment, I use Bokeh library to visualize the dataframe. As an example, I set trading_days of 3.
 
 <img width="317" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/96b1cb15-be73-425b-b006-f07289307928">
