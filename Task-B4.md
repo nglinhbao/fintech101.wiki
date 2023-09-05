@@ -1,6 +1,6 @@
 # Machine learning 1
 
-The functions that are related to the training machine learning model are kept in train.py file
+The functions that are related to the training machine learning model are kept in train.py, test.py file
 
 ## Function that takes as input several parameters including the number of layers, the size of each layer, and the layer name and returns a Deep Learning model.
 
