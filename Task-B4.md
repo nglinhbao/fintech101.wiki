@@ -1,6 +1,6 @@
 # Machine learning 1
 
-The functions that are related to the training machine learning model are kept in train.py, test.py file
+The functions that are related to the training machine learning model are kept in train.py and test.py file
 
 ## Function that takes as input several parameters including the number of layers, the size of each layer, and the layer name and returns a Deep Learning model.
 
@@ -24,7 +24,7 @@ The following layers are relatively similar, except for `return_sequences=False`
 
 <img width="595" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/02946204-0af2-44e9-a766-2ee544337b08">
 
-The hidden layers follow the same code as the first layer, but there is no `batch_input_shape` argument.
+The hidden layers follow the same code as the first layer, but there is no `batch_input_shape` argument and `return_sequences=True`.
 
 <img width="587" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/30b854f4-ad82-4c56-8527-adc025a82374">
 
@@ -36,7 +36,7 @@ Finally, it adds a Dense layer with a linear activation function as the output l
 
 <img width="494" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/f884f081-0ddf-4702-bd66-29d49437d2f3">
 
-## Function to experiment with different hyperparameter configurations (e.g. different numbers of layers and layer sizes, number of epochs, batch sizes, etc.)
+## Function to experiment with different DL networks (e.g., LSTM, RNN, GRU, etc.) and with different hyperparameter configurations (e.g. different numbers of layers and layer sizes, number of epochs, batch sizes, etc.)
 
 ### Create a train_model function
 
@@ -68,7 +68,7 @@ The training history (e.g., loss and metrics at each epoch) is stored in the his
 
 <img width="582" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/20d8ad3c-6780-4c32-9297-74ef21cc1fac">
 
-`get_final_df(model, data, scale, lookup_step)`: This function takes a trained model, a dataframe (data), scale boolean, and a lookup_step value. It constructs a final df that Adj Close, Adj Close_{lookup_step}, true_Adj Close_{lookup_step}, buy_profit, sell_profit.
+`get_final_df(model, data, scale, lookup_step)`: This function takes a trained model, a dataframe (data), scale boolean, and a lookup_step value. It constructs a final df that includes Adj Close, Adj Close_{lookup_step}, true_Adj Close_{lookup_step}, buy_profit, sell_profit.
 
 <img width="895" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/9943f98a-b208-44b9-82a9-39c42e9d7c92">
 
