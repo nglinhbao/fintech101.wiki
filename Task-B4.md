@@ -80,7 +80,7 @@ The training history (e.g., loss and metrics at each epoch) is stored in the his
 
 ![image](https://github.com/nglinhbao/fintech101/assets/110576552/7f5425c4-4194-4454-a826-02dfa021a55e)
 
-### Modify main.py
+## Modify main.py
 
 In the main code create_model, train_model and test_model are implemented. There is also a boolean train if the user want to train a new model or use the trained model that is stored in the results folder.
 
