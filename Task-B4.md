@@ -62,5 +62,32 @@ The training history (e.g., loss and metrics at each epoch) is stored in the his
 
 <img width="526" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/b45d6031-b723-405b-87ef-4e43908c3c35">
 
+### Create test_model function
+
+`plot_graph(test_df, lookup_step)`: This function plots the true close price (in blue) along with the predicted close price (in red) for a given test_df DataFrame.
+
+<img width="582" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/20d8ad3c-6780-4c32-9297-74ef21cc1fac">
+
+`get_final_df(model, data, scale, lookup_step)`: This function takes a trained model, a dataframe (data), scale boolean, and a lookup_step value. It constructs a final df that Adj Close, Adj Close_{lookup_step}, true_Adj Close_{lookup_step}, buy_profit, sell_profit.
+
+<img width="895" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/9943f98a-b208-44b9-82a9-39c42e9d7c92">
+
+`predict(model, data, n_steps, scale)`: Given a model, data dataframe, a number of steps (n_steps), and scale boolean, this function predicts the future price. It takes the last sequence of data, makes a prediction, and optionally scales the result back to the original price range.
+
+<img width="762" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/494cd603-fd7e-4e49-a4d2-98809d99d823">
+
+`test_model(data, model, model_name, scale, lookup_step, loss_name, n_steps)`: This is the main function for testing and evaluating the model. It loads the optimal model weights from a specified file, evaluates the model on the test data, calculates various metrics, and prints the results. It also plots a graph comparing actual and predicted prices and saves the results to a CSV file.
+
+![image](https://github.com/nglinhbao/fintech101/assets/110576552/7f5425c4-4194-4454-a826-02dfa021a55e)
+
+### Modify main.py
+
+In the main code create_model, train_model and test_model are implemented. There is also a boolean train if the user want to train a new model or use the trained model that is stored in the results folder.
+
+<img width="604" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/11a7c962-4e46-460a-a5b6-c1e8c6cbb1e1">
+
+Many parameters are set in main.py so they can be passed to the functions.
+
+<img width="554" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/49bddd43-75c8-45fd-9224-1b4d3b07c3dd">
 
 
