@@ -90,4 +90,34 @@ Many parameters are set in main.py so they can be passed to the functions.
 
 <img width="554" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/49bddd43-75c8-45fd-9224-1b4d3b07c3dd">
 
+## Testing DL models and model training
 
+Model and training parameters
+
+<img width="291" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/b7197f75-1866-4b56-bd67-1fddac2ead9b">
+
+### GRU
+
+<img width="640" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/f133bb4f-05b6-41c0-b75e-7a0e9b0f9661">
+
+<img width="752" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/e1c3ffee-109a-4757-85bb-35aa6d9e64f4">
+
+### LSTM
+
+<img width="649" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/2ad136a1-7efe-4cad-a3f5-9f02e2387302">
+
+<img width="752" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/0738cfcc-a43d-4e95-a719-e8f240aa1db3">
+
+### RNN 
+
+<img width="692" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/858ffd01-823c-40fa-a2eb-44dcda1332d5">
+
+with UNITS=150:
+
+<img width="752" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/d0fa09c9-c484-46e3-9614-331d84b98a80">
+
+with UNITS=256:
+
+<img width="752" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/06a2819c-3697-4d47-b8da-038db9d484f0">
+
+Consequently, configuring with units=150 results in a better prediction
