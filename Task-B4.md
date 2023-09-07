@@ -114,10 +114,10 @@ Model and training parameters
 
 with UNITS=150:
 
-<img width="752" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/d0fa09c9-c484-46e3-9614-331d84b98a80">
+<img width="752" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/b7fa9db5-df7c-4290-91de-f437ad12b9e9">
 
 with UNITS=256:
 
 <img width="752" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/06a2819c-3697-4d47-b8da-038db9d484f0">
 
-Consequently, configuring with units=150 results in a better prediction
+Consequently, configuring with units=150 results in a better prediction.
