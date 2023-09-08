@@ -120,4 +120,4 @@ with UNITS=256:
 
 <img width="752" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/06a2819c-3697-4d47-b8da-038db9d484f0">
 
-Consequently, configuring with units=150 results in a better prediction.
+Consequently, configuring with units=150 results in a better prediction. This may be due to the model being overfitting for units=256.
