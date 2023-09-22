@@ -72,4 +72,4 @@ The result below uses:
 * K_DAYS = 3
 * N_STEPS = 50
 
-<img width="1440" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/d87bc311-6a37-41ca-a12c-1f99a4fdaca2">
+<img width="1439" alt="image" src="https://github.com/nglinhbao/fintech101/assets/110576552/b8a24152-85b6-4176-ac65-48777d4272a9">
