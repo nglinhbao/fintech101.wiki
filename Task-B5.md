@@ -1,6 +1,6 @@
 In this week's task, I added the features of multivariate and multistep prediction functions.
 
-As the modification appears in multiple files, the users still can modify the variables of K_DAYS, FEATURE_COLUMNS, and N_STEPS in main.py to personalize the program.
+As the modification appears in multiple files, the users still can modify the variables of K_DAYS, FEATURE_COLUMNS, and N_STEPS in main.py to personalize the multivariate and multistep prediction.
 
 # Multivariate 
 
